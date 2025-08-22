@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FELIX RECURSOS</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url('https://images.unsplash.com/photo-1555949963-aa79dcee981d?auto=format&fit=crop&w=1950&q=80');
+      background-size: cover;
+      background-position: center;
+      backdrop-filter: blur(3px);
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .container {
+      background-color: rgba(0, 0, 0, 0.75);
+      padding: 30px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 900px;
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 1px;
+      color: #00ffff;
+      margin-top: 25px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 15px;
+      flex-wrap: wrap;
+    }
+
+    button, a.redirect {
+      background-color: #00ffff;
+      color: #000;
+      border: none;
+      padding: 10px 20px;
+      margin: 5px 0;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover, a.redirect:hover {
+      background-color: #00cccc;
+    }
+
+    .section {
+      margin-top: 30px;
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .descripcion h3 {
+      text-align: center;
+    }
+
+    .file-list {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .file-list li {
+      margin-bottom: 10px;
+    }
+
+    .file-list a {
+      color: #00ffff;
+      font-size: 16px;
+      text-decoration: none;
+    }
+
+    .file-list a:hover {
+      color: #00cccc;
+    }
+
+    @media (max-width: 600px) {
+      .buttons {
+        flex-direction: column;
+      }
+
+      button, a.redirect {
+        width: 100%;
+      }
+    }
+
+    .h3{
+      text-align: center;
+      color: darkolivegreen;
+    }
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+
+
+
+
+    <h1>FELIX PC'S</h1>
+
+    <!-- Botón para copiar texto -->
+    <div class="buttons">
+      <button onclick="copyText()">📋 Activar office</button>
+    </div>
+
+    <!-- Sección Archivos Office -->
+    <div class="section">
+      <h2>📂Office</h2>
+      <ul class="file-list">
+        <li><a href="https://drive.google.com/file/d/17UorlRq07e0bsHt0R1klRqQdBzQtGrGg/view?usp=drive_link" download>Descargar office LTSC</a></li>
+      </ul>
+    </div>
+
+    <!-- Sección Archivos Windows -->
+    <div class="section">
+      <h2>💻 WINDOWS</h2>
+      <ul class="file-list">
+        <li><a href="https://www.microsoft.com/es-es/software-download/windows11" download>WINDOWS 11</a></li>
+        <li><a href="https://www.microsoft.com/es-es/software-download/windows10" download>WINDOWS 10</a></li>
+      </ul>
+
+      <h2>💻 MINIOS</h2>
+      <ul class="file-list">
+        <li><a href="https://drive.google.com/file/d/1mtf-5M_UKco5j2wglgrXtKt0BnIEwKsW/view?usp=drive_link" download>LTSC 21H2</a></li>
+        <li><a href="https://www.dprojects.org/minios" download>MAS</a></li>
+      </ul>
+ 
+      <h2>💻 WINDOWS X LITE</h2>
+      <ul class="file-list">
+        <li><a href="https://windowsxlite.com/downloads/" download>DESCARGAR</a></li>
+      
+      </ul>
+
+    <!-- Sección Archivos Linux -->
+    <div class="section">
+      <h2>🐧LINUX</h2>
+      <ul class="file-list">
+        <li><a href="https://www.deepin.org/en/download/" download>DEEPIN</a></li>
+        <li><a href="https://linuxmint.com/" download>LINUX MINT</a></li>
+        <li><a href="https://ubuntu.com/#download-ubuntu" download>UBUNTU</a></li>
+      </ul>
+    </div>
+
+    <!-- Redirección a otras webs -->
+    <div class="buttons">
+      <a class="redirect" href="https://www.instagram.com/felixpcs?igsh=b2Z4NzI4anIxcDY4" target="_blank">INSTAGRAM</a>
+    </div>
+
+    <div class="descripcion">
+      <h3>Felix Formanttel estudiante programacion e informatica</h3>
+    </div>
+    
+  </div>
+
+  <script>
+    // Copiar texto al portapapeles
+    function copyText() {
+      const text = 'irm https://massgrave.dev/get | iex';
+      navigator.clipboard.writeText(text).then(() => {
+        alert('Texto copiado al portapapeles');
+      }).catch((err) => {
+        alert('Error al copiar el texto: ' + err);
+      });
+    }
+  </script>
+</body>
+</html>
+
+
+
